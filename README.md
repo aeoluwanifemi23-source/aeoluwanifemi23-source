@@ -8,7 +8,7 @@ I'm Abe Enoch Oluwanifemi, a Computer Engineering student at the University of L
 |---|---|---|
 | [Nife's Test Driller](https://github.com/aeoluwanifemi23-source/nife-test-driller) ([live](https://nife-test-driller.vercel.app)) | Exam practice app for UNILAG students, with 2,123 questions across 7 courses | React |
 | [SkillSwap](https://github.com/aeoluwanifemi23-source/skillswap) ([live](https://skillswap-0w1p.onrender.com), [demo video](https://youtu.be/kfcBPrH_TxY)) | People trade skills instead of paying for lessons. My CS50x final project. | Python, Flask, SQL |
-| [Vehicle Access Control](https://github.com/aeoluwanifemi23-source/Vehicle-Access-control) | Gate console that always lets emergency vehicles through first | C, React |
+| [Vehicle Access Control](https://github.com/aeoluwanifemi23-source/Vehicle-Access-control) ([live](https://vehicle-access-control-0c78.onrender.com)) | Gate console that always lets emergency vehicles through first | C, React |
 | [SmartFlow AI](https://github.com/aeoluwanifemi23-source/SmartFlow-AI) ([live](https://smart-flow-ai-five.vercel.app)) | Live simulation comparing adaptive traffic lights with fixed timers | Python, FastAPI, React |
 | [Student Portal API](https://github.com/aeoluwanifemi23-source/student-portal-api) | Student accounts API with login and per-student access | Node.js, Express, MongoDB |
 
