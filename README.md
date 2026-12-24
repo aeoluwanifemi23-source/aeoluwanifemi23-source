@@ -19,10 +19,10 @@ I'm Abe Enoch Oluwanifemi, a Computer Engineering student at the University of L
 
 ## Tools I use
 
-**Languages:** C, Python, JavaScript
-**Backend:** Node.js, Express, Flask, FastAPI, MongoDB, SQL
-**Frontend:** React, HTML, CSS
-**Hardware:** Arduino
+- **Languages:** C, Python, JavaScript
+- **Backend:** Node.js, Express, Flask, FastAPI, MongoDB, SQL
+- **Frontend:** React, HTML, CSS
+- **Hardware:** Arduino
 
 ## Contact
 
